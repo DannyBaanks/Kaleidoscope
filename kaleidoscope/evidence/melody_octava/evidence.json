@@ -1,0 +1,1126 @@
+{
+ "ring": "FLOW-B > BEAT > WAV > DETECTOR > INTENCION > FLOW-RG",
+ "melody": "octava",
+ "iterations": [
+  {
+   "iteration": 0,
+   "seed": "kaleidoscope\\evidence\\melody_octava\\it00_seed.png",
+   "flow": {
+    "stdout": "Cargado kaleidoscope\\evidence\\melody_octava\\it00_seed.png (64x64)\nPart\u00edculas iniciales: 9\nTicks: 9\nPart\u00edculas spawn: 9\nVivas al final: 0\nSalida: it00_flow_b.png, it00_flow_trace.png, it00_flow.csv",
+    "out_b": "kaleidoscope\\evidence\\melody_octava\\it00_flow_b.png",
+    "out_trace": "kaleidoscope\\evidence\\melody_octava\\it00_flow_trace.png",
+    "out_csv": "kaleidoscope\\evidence\\melody_octava\\it00_flow.csv"
+   },
+   "program_len": 117,
+   "program_ascii": "\ufffdT3D4N\u0006\u0001.PN\u0015\u0001.PN&\u0001.PN7\u0001.PNJ\u0001.PN]\u0001.PNr\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PNr\u0001.PN]\u0001.PNJ\u0001.PN7\u0001.PN&\u0001.PN\u0015\u0001.PH\u0000",
+   "image": {
+    "image": "kaleidoscope\\evidence\\melody_octava\\it00_disk.img",
+    "image_bytes": 1474560,
+    "image_sha256": "473a2b7c3c95b1a10f7bdd3e6cb3f90153482f24269cb74f029b89b4d9c2cd40",
+    "program": "\ufffdT3D4N\u0006\u0001.PN\u0015\u0001.PN&\u0001.PN7\u0001.PNJ\u0001.PN]\u0001.PNr\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PNr\u0001.PN]\u0001.PNJ\u0001.PN7\u0001.PN&\u0001.PN\u0015\u0001.PH\u0000",
+    "program_len": 117,
+    "program_sha256": "24557417d6454cc4ba48aa8bd9fc3dac8e92199c97efbe0a89c3d98f786f1a2c",
+    "boot_sha256": "722485f4592974588189aba580507375f1257d0a922644134f4254a0e25a7d23"
+   },
+   "emulator": {
+    "halted": true,
+    "crash": "",
+    "steps": 14621,
+    "max_addr": 31743,
+    "max_addr_ok": true
+   },
+   "wav": "kaleidoscope\\evidence\\melody_octava\\it00_note.wav",
+   "played": [
+    [
+     262.0,
+     0.22
+    ],
+    [
+     277.0,
+     0.22
+    ],
+    [
+     294.0,
+     0.22
+    ],
+    [
+     311.1,
+     0.22
+    ],
+    [
+     330.1,
+     0.22
+    ],
+    [
+     349.1,
+     0.22
+    ],
+    [
+     370.1,
+     0.22
+    ],
+    [
+     392.1,
+     0.22
+    ],
+    [
+     415.0,
+     0.22
+    ],
+    [
+     440.1,
+     0.22
+    ],
+    [
+     466.1,
+     0.22
+    ],
+    [
+     494.1,
+     0.22
+    ],
+    [
+     466.1,
+     0.22
+    ],
+    [
+     440.1,
+     0.22
+    ],
+    [
+     415.0,
+     0.22
+    ],
+    [
+     392.1,
+     0.22
+    ],
+    [
+     370.1,
+     0.22
+    ],
+    [
+     349.1,
+     0.22
+    ],
+    [
+     330.1,
+     0.22
+    ],
+    [
+     311.1,
+     0.22
+    ],
+    [
+     294.0,
+     0.275
+    ],
+    [
+     277.0,
+     0.22
+    ]
+   ],
+   "heard": [
+    [
+     262,
+     0.22
+    ],
+    [
+     277,
+     0.221
+    ],
+    [
+     294,
+     0.22
+    ],
+    [
+     311,
+     0.221
+    ],
+    [
+     330,
+     0.221
+    ],
+    [
+     349,
+     0.221
+    ],
+    [
+     370,
+     0.221
+    ],
+    [
+     392,
+     0.22
+    ],
+    [
+     415,
+     0.22
+    ],
+    [
+     440,
+     0.221
+    ],
+    [
+     466,
+     0.221
+    ],
+    [
+     494,
+     0.221
+    ],
+    [
+     466,
+     0.221
+    ],
+    [
+     440,
+     0.22
+    ],
+    [
+     415,
+     0.221
+    ],
+    [
+     392,
+     0.221
+    ],
+    [
+     370,
+     0.221
+    ],
+    [
+     349,
+     0.221
+    ],
+    [
+     330,
+     0.22
+    ],
+    [
+     311,
+     0.221
+    ],
+    [
+     294,
+     0.276
+    ],
+    [
+     277,
+     0.22
+    ]
+   ],
+   "reconcile": {
+    "played": 22,
+    "heard": 22,
+    "matched": 22,
+    "ratio": 1.0,
+    "ok": true
+   },
+   "intencion": {
+    "direction": [
+     -0.9245,
+     0.3811
+    ],
+    "angle": 2.7506,
+    "phrase": "avanza hacia el oeste"
+   }
+  },
+  {
+   "iteration": 1,
+   "seed": "kaleidoscope\\evidence\\melody_octava\\it01_seed.png",
+   "flow": {
+    "stdout": "Cargado kaleidoscope\\evidence\\melody_octava\\it01_seed.png (64x64)\nPart\u00edculas iniciales: 9\nTicks: 8\nPart\u00edculas spawn: 9\nVivas al final: 0\nSalida: it01_flow_b.png, it01_flow_trace.png, it01_flow.csv",
+    "out_b": "kaleidoscope\\evidence\\melody_octava\\it01_flow_b.png",
+    "out_trace": "kaleidoscope\\evidence\\melody_octava\\it01_flow_trace.png",
+    "out_csv": "kaleidoscope\\evidence\\melody_octava\\it01_flow.csv"
+   },
+   "program_len": 117,
+   "program_ascii": "\ufffdT3D4N\u0006\u0001.PN\u0015\u0001.PN&\u0001.PN7\u0001.PNJ\u0001.PN]\u0001.PNr\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PNr\u0001.PN]\u0001.PNJ\u0001.PN7\u0001.PN&\u0001.PN\u0015\u0001.PH\u0000",
+   "image": {
+    "image": "kaleidoscope\\evidence\\melody_octava\\it01_disk.img",
+    "image_bytes": 1474560,
+    "image_sha256": "473a2b7c3c95b1a10f7bdd3e6cb3f90153482f24269cb74f029b89b4d9c2cd40",
+    "program": "\ufffdT3D4N\u0006\u0001.PN\u0015\u0001.PN&\u0001.PN7\u0001.PNJ\u0001.PN]\u0001.PNr\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PNr\u0001.PN]\u0001.PNJ\u0001.PN7\u0001.PN&\u0001.PN\u0015\u0001.PH\u0000",
+    "program_len": 117,
+    "program_sha256": "24557417d6454cc4ba48aa8bd9fc3dac8e92199c97efbe0a89c3d98f786f1a2c",
+    "boot_sha256": "722485f4592974588189aba580507375f1257d0a922644134f4254a0e25a7d23"
+   },
+   "emulator": {
+    "halted": true,
+    "crash": "",
+    "steps": 18617,
+    "max_addr": 31743,
+    "max_addr_ok": true
+   },
+   "wav": "kaleidoscope\\evidence\\melody_octava\\it01_note.wav",
+   "played": [
+    [
+     262.0,
+     0.22
+    ],
+    [
+     277.0,
+     0.22
+    ],
+    [
+     294.0,
+     0.22
+    ],
+    [
+     311.1,
+     0.22
+    ],
+    [
+     330.1,
+     0.22
+    ],
+    [
+     349.1,
+     0.275
+    ],
+    [
+     370.1,
+     0.22
+    ],
+    [
+     392.1,
+     0.22
+    ],
+    [
+     415.0,
+     0.275
+    ],
+    [
+     440.1,
+     0.22
+    ],
+    [
+     466.1,
+     0.22
+    ],
+    [
+     494.1,
+     0.22
+    ],
+    [
+     466.1,
+     0.22
+    ],
+    [
+     440.1,
+     0.22
+    ],
+    [
+     415.0,
+     0.22
+    ],
+    [
+     392.1,
+     0.22
+    ],
+    [
+     370.1,
+     0.22
+    ],
+    [
+     349.1,
+     0.22
+    ],
+    [
+     330.1,
+     0.22
+    ],
+    [
+     311.1,
+     0.22
+    ],
+    [
+     294.0,
+     0.22
+    ],
+    [
+     277.0,
+     0.22
+    ]
+   ],
+   "heard": [
+    [
+     262,
+     0.22
+    ],
+    [
+     277,
+     0.22
+    ],
+    [
+     294,
+     0.221
+    ],
+    [
+     311,
+     0.221
+    ],
+    [
+     330,
+     0.221
+    ],
+    [
+     349,
+     0.275
+    ],
+    [
+     370,
+     0.221
+    ],
+    [
+     392,
+     0.22
+    ],
+    [
+     415,
+     0.276
+    ],
+    [
+     440,
+     0.221
+    ],
+    [
+     466,
+     0.22
+    ],
+    [
+     494,
+     0.221
+    ],
+    [
+     466,
+     0.22
+    ],
+    [
+     440,
+     0.221
+    ],
+    [
+     415,
+     0.22
+    ],
+    [
+     392,
+     0.221
+    ],
+    [
+     370,
+     0.221
+    ],
+    [
+     349,
+     0.221
+    ],
+    [
+     330,
+     0.221
+    ],
+    [
+     311,
+     0.22
+    ],
+    [
+     294,
+     0.221
+    ],
+    [
+     277,
+     0.22
+    ]
+   ],
+   "reconcile": {
+    "played": 22,
+    "heard": 22,
+    "matched": 22,
+    "ratio": 1.0,
+    "ok": true
+   },
+   "intencion": {
+    "direction": [
+     -0.9831,
+     0.183
+    ],
+    "angle": 2.9575,
+    "phrase": "avanza hacia el oeste"
+   }
+  },
+  {
+   "iteration": 2,
+   "seed": "kaleidoscope\\evidence\\melody_octava\\it02_seed.png",
+   "flow": {
+    "stdout": "Cargado kaleidoscope\\evidence\\melody_octava\\it02_seed.png (64x64)\nPart\u00edculas iniciales: 9\nTicks: 11\nPart\u00edculas spawn: 9\nVivas al final: 0\nSalida: it02_flow_b.png, it02_flow_trace.png, it02_flow.csv",
+    "out_b": "kaleidoscope\\evidence\\melody_octava\\it02_flow_b.png",
+    "out_trace": "kaleidoscope\\evidence\\melody_octava\\it02_flow_trace.png",
+    "out_csv": "kaleidoscope\\evidence\\melody_octava\\it02_flow.csv"
+   },
+   "program_len": 117,
+   "program_ascii": "\ufffdT3D4N\u0006\u0001.PN\u0015\u0001.PN&\u0001.PN7\u0001.PNJ\u0001.PN]\u0001.PNr\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PNr\u0001.PN]\u0001.PNJ\u0001.PN7\u0001.PN&\u0001.PN\u0015\u0001.PH\u0000",
+   "image": {
+    "image": "kaleidoscope\\evidence\\melody_octava\\it02_disk.img",
+    "image_bytes": 1474560,
+    "image_sha256": "473a2b7c3c95b1a10f7bdd3e6cb3f90153482f24269cb74f029b89b4d9c2cd40",
+    "program": "\ufffdT3D4N\u0006\u0001.PN\u0015\u0001.PN&\u0001.PN7\u0001.PNJ\u0001.PN]\u0001.PNr\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PNr\u0001.PN]\u0001.PNJ\u0001.PN7\u0001.PN&\u0001.PN\u0015\u0001.PH\u0000",
+    "program_len": 117,
+    "program_sha256": "24557417d6454cc4ba48aa8bd9fc3dac8e92199c97efbe0a89c3d98f786f1a2c",
+    "boot_sha256": "722485f4592974588189aba580507375f1257d0a922644134f4254a0e25a7d23"
+   },
+   "emulator": {
+    "halted": true,
+    "crash": "",
+    "steps": 14624,
+    "max_addr": 31743,
+    "max_addr_ok": true
+   },
+   "wav": "kaleidoscope\\evidence\\melody_octava\\it02_note.wav",
+   "played": [
+    [
+     262.0,
+     0.22
+    ],
+    [
+     277.0,
+     0.275
+    ],
+    [
+     294.0,
+     0.22
+    ],
+    [
+     311.1,
+     0.22
+    ],
+    [
+     330.1,
+     0.22
+    ],
+    [
+     349.1,
+     0.22
+    ],
+    [
+     370.1,
+     0.275
+    ],
+    [
+     392.1,
+     0.22
+    ],
+    [
+     415.0,
+     0.22
+    ],
+    [
+     440.1,
+     0.22
+    ],
+    [
+     466.1,
+     0.22
+    ],
+    [
+     494.1,
+     0.22
+    ],
+    [
+     466.1,
+     0.22
+    ],
+    [
+     440.1,
+     0.22
+    ],
+    [
+     415.0,
+     0.22
+    ],
+    [
+     392.1,
+     0.22
+    ],
+    [
+     370.1,
+     0.22
+    ],
+    [
+     349.1,
+     0.22
+    ],
+    [
+     330.1,
+     0.22
+    ],
+    [
+     311.1,
+     0.22
+    ],
+    [
+     294.0,
+     0.22
+    ],
+    [
+     277.0,
+     0.22
+    ]
+   ],
+   "heard": [
+    [
+     262,
+     0.22
+    ],
+    [
+     277,
+     0.276
+    ],
+    [
+     294,
+     0.221
+    ],
+    [
+     311,
+     0.221
+    ],
+    [
+     330,
+     0.221
+    ],
+    [
+     349,
+     0.221
+    ],
+    [
+     370,
+     0.276
+    ],
+    [
+     392,
+     0.221
+    ],
+    [
+     415,
+     0.22
+    ],
+    [
+     440,
+     0.22
+    ],
+    [
+     466,
+     0.221
+    ],
+    [
+     494,
+     0.221
+    ],
+    [
+     466,
+     0.221
+    ],
+    [
+     440,
+     0.221
+    ],
+    [
+     415,
+     0.22
+    ],
+    [
+     392,
+     0.221
+    ],
+    [
+     370,
+     0.221
+    ],
+    [
+     349,
+     0.221
+    ],
+    [
+     330,
+     0.221
+    ],
+    [
+     311,
+     0.22
+    ],
+    [
+     294,
+     0.221
+    ],
+    [
+     277,
+     0.22
+    ]
+   ],
+   "reconcile": {
+    "played": 22,
+    "heard": 22,
+    "matched": 22,
+    "ratio": 1.0,
+    "ok": true
+   },
+   "intencion": {
+    "direction": [
+     -0.9494,
+     0.3142
+    ],
+    "angle": 2.822,
+    "phrase": "avanza hacia el oeste"
+   }
+  },
+  {
+   "iteration": 3,
+   "seed": "kaleidoscope\\evidence\\melody_octava\\it03_seed.png",
+   "flow": {
+    "stdout": "Cargado kaleidoscope\\evidence\\melody_octava\\it03_seed.png (64x64)\nPart\u00edculas iniciales: 9\nTicks: 14\nPart\u00edculas spawn: 9\nVivas al final: 0\nSalida: it03_flow_b.png, it03_flow_trace.png, it03_flow.csv",
+    "out_b": "kaleidoscope\\evidence\\melody_octava\\it03_flow_b.png",
+    "out_trace": "kaleidoscope\\evidence\\melody_octava\\it03_flow_trace.png",
+    "out_csv": "kaleidoscope\\evidence\\melody_octava\\it03_flow.csv"
+   },
+   "program_len": 117,
+   "program_ascii": "\ufffdT3D4N\u0006\u0001.PN\u0015\u0001.PN&\u0001.PN7\u0001.PNJ\u0001.PN]\u0001.PNr\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PNr\u0001.PN]\u0001.PNJ\u0001.PN7\u0001.PN&\u0001.PN\u0015\u0001.PH\u0000",
+   "image": {
+    "image": "kaleidoscope\\evidence\\melody_octava\\it03_disk.img",
+    "image_bytes": 1474560,
+    "image_sha256": "473a2b7c3c95b1a10f7bdd3e6cb3f90153482f24269cb74f029b89b4d9c2cd40",
+    "program": "\ufffdT3D4N\u0006\u0001.PN\u0015\u0001.PN&\u0001.PN7\u0001.PNJ\u0001.PN]\u0001.PNr\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PNr\u0001.PN]\u0001.PNJ\u0001.PN7\u0001.PN&\u0001.PN\u0015\u0001.PH\u0000",
+    "program_len": 117,
+    "program_sha256": "24557417d6454cc4ba48aa8bd9fc3dac8e92199c97efbe0a89c3d98f786f1a2c",
+    "boot_sha256": "722485f4592974588189aba580507375f1257d0a922644134f4254a0e25a7d23"
+   },
+   "emulator": {
+    "halted": true,
+    "crash": "",
+    "steps": 14534,
+    "max_addr": 31743,
+    "max_addr_ok": true
+   },
+   "wav": "kaleidoscope\\evidence\\melody_octava\\it03_note.wav",
+   "played": [
+    [
+     262.0,
+     0.22
+    ],
+    [
+     277.0,
+     0.275
+    ],
+    [
+     294.0,
+     0.22
+    ],
+    [
+     311.1,
+     0.22
+    ],
+    [
+     330.1,
+     0.22
+    ],
+    [
+     349.1,
+     0.22
+    ],
+    [
+     370.1,
+     0.22
+    ],
+    [
+     392.1,
+     0.22
+    ],
+    [
+     415.0,
+     0.22
+    ],
+    [
+     440.1,
+     0.22
+    ],
+    [
+     466.1,
+     0.22
+    ],
+    [
+     494.1,
+     0.22
+    ],
+    [
+     466.1,
+     0.22
+    ],
+    [
+     440.1,
+     0.22
+    ],
+    [
+     415.0,
+     0.275
+    ],
+    [
+     392.1,
+     0.22
+    ],
+    [
+     370.1,
+     0.22
+    ],
+    [
+     349.1,
+     0.22
+    ],
+    [
+     330.1,
+     0.22
+    ],
+    [
+     311.1,
+     0.22
+    ],
+    [
+     294.0,
+     0.22
+    ],
+    [
+     277.0,
+     0.22
+    ]
+   ],
+   "heard": [
+    [
+     262,
+     0.22
+    ],
+    [
+     277,
+     0.275
+    ],
+    [
+     294,
+     0.221
+    ],
+    [
+     311,
+     0.221
+    ],
+    [
+     330,
+     0.221
+    ],
+    [
+     349,
+     0.221
+    ],
+    [
+     370,
+     0.221
+    ],
+    [
+     392,
+     0.22
+    ],
+    [
+     415,
+     0.221
+    ],
+    [
+     440,
+     0.221
+    ],
+    [
+     466,
+     0.221
+    ],
+    [
+     494,
+     0.221
+    ],
+    [
+     466,
+     0.22
+    ],
+    [
+     440,
+     0.22
+    ],
+    [
+     415,
+     0.276
+    ],
+    [
+     392,
+     0.221
+    ],
+    [
+     370,
+     0.221
+    ],
+    [
+     349,
+     0.221
+    ],
+    [
+     330,
+     0.221
+    ],
+    [
+     311,
+     0.22
+    ],
+    [
+     294,
+     0.22
+    ],
+    [
+     277,
+     0.22
+    ]
+   ],
+   "reconcile": {
+    "played": 22,
+    "heard": 22,
+    "matched": 22,
+    "ratio": 1.0,
+    "ok": true
+   },
+   "intencion": {
+    "direction": [
+     -0.9749,
+     0.2225
+    ],
+    "angle": 2.9172,
+    "phrase": "avanza hacia el oeste"
+   }
+  },
+  {
+   "iteration": 4,
+   "seed": "kaleidoscope\\evidence\\melody_octava\\it04_seed.png",
+   "flow": {
+    "stdout": "Cargado kaleidoscope\\evidence\\melody_octava\\it04_seed.png (64x64)\nPart\u00edculas iniciales: 9\nTicks: 11\nPart\u00edculas spawn: 9\nVivas al final: 0\nSalida: it04_flow_b.png, it04_flow_trace.png, it04_flow.csv",
+    "out_b": "kaleidoscope\\evidence\\melody_octava\\it04_flow_b.png",
+    "out_trace": "kaleidoscope\\evidence\\melody_octava\\it04_flow_trace.png",
+    "out_csv": "kaleidoscope\\evidence\\melody_octava\\it04_flow.csv"
+   },
+   "program_len": 117,
+   "program_ascii": "\ufffdT3D4N\u0006\u0001.PN\u0015\u0001.PN&\u0001.PN7\u0001.PNJ\u0001.PN]\u0001.PNr\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PNr\u0001.PN]\u0001.PNJ\u0001.PN7\u0001.PN&\u0001.PN\u0015\u0001.PH\u0000",
+   "image": {
+    "image": "kaleidoscope\\evidence\\melody_octava\\it04_disk.img",
+    "image_bytes": 1474560,
+    "image_sha256": "473a2b7c3c95b1a10f7bdd3e6cb3f90153482f24269cb74f029b89b4d9c2cd40",
+    "program": "\ufffdT3D4N\u0006\u0001.PN\u0015\u0001.PN&\u0001.PN7\u0001.PNJ\u0001.PN]\u0001.PNr\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PNr\u0001.PN]\u0001.PNJ\u0001.PN7\u0001.PN&\u0001.PN\u0015\u0001.PH\u0000",
+    "program_len": 117,
+    "program_sha256": "24557417d6454cc4ba48aa8bd9fc3dac8e92199c97efbe0a89c3d98f786f1a2c",
+    "boot_sha256": "722485f4592974588189aba580507375f1257d0a922644134f4254a0e25a7d23"
+   },
+   "emulator": {
+    "halted": true,
+    "crash": "",
+    "steps": 16265,
+    "max_addr": 31743,
+    "max_addr_ok": true
+   },
+   "wav": "kaleidoscope\\evidence\\melody_octava\\it04_note.wav",
+   "played": [
+    [
+     262.0,
+     0.22
+    ],
+    [
+     277.0,
+     0.22
+    ],
+    [
+     294.0,
+     0.22
+    ],
+    [
+     311.1,
+     0.22
+    ],
+    [
+     330.1,
+     0.22
+    ],
+    [
+     349.1,
+     0.275
+    ],
+    [
+     370.1,
+     0.275
+    ],
+    [
+     392.1,
+     0.22
+    ],
+    [
+     415.0,
+     0.22
+    ],
+    [
+     440.1,
+     0.22
+    ],
+    [
+     466.1,
+     0.22
+    ],
+    [
+     494.1,
+     0.22
+    ],
+    [
+     466.1,
+     0.22
+    ],
+    [
+     440.1,
+     0.22
+    ],
+    [
+     415.0,
+     0.275
+    ],
+    [
+     392.1,
+     0.22
+    ],
+    [
+     370.1,
+     0.22
+    ],
+    [
+     349.1,
+     0.22
+    ],
+    [
+     330.1,
+     0.22
+    ],
+    [
+     311.1,
+     0.22
+    ],
+    [
+     294.0,
+     0.22
+    ],
+    [
+     277.0,
+     0.22
+    ]
+   ],
+   "heard": [
+    [
+     262,
+     0.22
+    ],
+    [
+     277,
+     0.22
+    ],
+    [
+     294,
+     0.221
+    ],
+    [
+     311,
+     0.221
+    ],
+    [
+     330,
+     0.221
+    ],
+    [
+     349,
+     0.275
+    ],
+    [
+     370,
+     0.276
+    ],
+    [
+     392,
+     0.221
+    ],
+    [
+     415,
+     0.221
+    ],
+    [
+     440,
+     0.22
+    ],
+    [
+     466,
+     0.221
+    ],
+    [
+     494,
+     0.22
+    ],
+    [
+     466,
+     0.221
+    ],
+    [
+     440,
+     0.221
+    ],
+    [
+     415,
+     0.276
+    ],
+    [
+     392,
+     0.22
+    ],
+    [
+     370,
+     0.221
+    ],
+    [
+     349,
+     0.221
+    ],
+    [
+     330,
+     0.221
+    ],
+    [
+     311,
+     0.221
+    ],
+    [
+     294,
+     0.22
+    ],
+    [
+     277,
+     0.22
+    ]
+   ],
+   "reconcile": {
+    "played": 22,
+    "heard": 22,
+    "matched": 22,
+    "ratio": 1.0,
+    "ok": true
+   },
+   "intencion": {
+    "direction": [
+     -0.9866,
+     0.1633
+    ],
+    "angle": 2.9776,
+    "phrase": "avanza hacia el oeste"
+   }
+  }
+ ]
+}

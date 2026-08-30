@@ -1,0 +1,446 @@
+{
+ "ring": "FLOW-B > BEAT > WAV > DETECTOR > INTENCION > FLOW-RG",
+ "melody": "pentas",
+ "iterations": [
+  {
+   "iteration": 0,
+   "seed": "kaleidoscope\\evidence\\melody_pentas\\it00_seed.png",
+   "flow": {
+    "stdout": "Cargado kaleidoscope\\evidence\\melody_pentas\\it00_seed.png (64x64)\nPart\u00edculas iniciales: 9\nTicks: 11\nPart\u00edculas spawn: 9\nVivas al final: 0\nSalida: it00_flow_b.png, it00_flow_trace.png, it00_flow.csv",
+    "out_b": "kaleidoscope\\evidence\\melody_pentas\\it00_flow_b.png",
+    "out_trace": "kaleidoscope\\evidence\\melody_pentas\\it00_flow_trace.png",
+    "out_csv": "kaleidoscope\\evidence\\melody_pentas\\it00_flow.csv"
+   },
+   "program_len": 32,
+   "program_ascii": "\ufffdT3D4N\u0006\u0001.PN&\u0001.PNJ\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PH\u0000",
+   "image": {
+    "image": "kaleidoscope\\evidence\\melody_pentas\\it00_disk.img",
+    "image_bytes": 1474560,
+    "image_sha256": "beceb733e5d389109c53f5e0b59f392f9a6537fde21852c1c6fcae5e8c136d70",
+    "program": "\ufffdT3D4N\u0006\u0001.PN&\u0001.PNJ\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PH\u0000",
+    "program_len": 32,
+    "program_sha256": "3ed5abcd6e62ef5bdd0f3ec9493f0648a8ce8a4afad221d48f20760fa4268960",
+    "boot_sha256": "722485f4592974588189aba580507375f1257d0a922644134f4254a0e25a7d23"
+   },
+   "emulator": {
+    "halted": true,
+    "crash": "",
+    "steps": 3062,
+    "max_addr": 31743,
+    "max_addr_ok": true
+   },
+   "wav": "kaleidoscope\\evidence\\melody_pentas\\it00_note.wav",
+   "played": [
+    [
+     262.0,
+     0.22
+    ],
+    [
+     294.0,
+     0.22
+    ],
+    [
+     330.1,
+     0.22
+    ],
+    [
+     392.1,
+     0.22
+    ],
+    [
+     440.1,
+     0.22
+    ]
+   ],
+   "heard": [
+    [
+     262,
+     0.22
+    ],
+    [
+     294,
+     0.22
+    ],
+    [
+     330,
+     0.221
+    ],
+    [
+     392,
+     0.221
+    ],
+    [
+     440,
+     0.22
+    ]
+   ],
+   "reconcile": {
+    "played": 5,
+    "heard": 5,
+    "matched": 5,
+    "ratio": 1.0,
+    "ok": true
+   },
+   "intencion": {
+    "direction": [
+     0.4881,
+     0.8728
+    ],
+    "angle": 1.0609,
+    "phrase": "avanza hacia el noreste"
+   }
+  },
+  {
+   "iteration": 1,
+   "seed": "kaleidoscope\\evidence\\melody_pentas\\it01_seed.png",
+   "flow": {
+    "stdout": "Cargado kaleidoscope\\evidence\\melody_pentas\\it01_seed.png (64x64)\nPart\u00edculas iniciales: 9\nTicks: 12\nPart\u00edculas spawn: 10\nVivas al final: 0\nSalida: it01_flow_b.png, it01_flow_trace.png, it01_flow.csv",
+    "out_b": "kaleidoscope\\evidence\\melody_pentas\\it01_flow_b.png",
+    "out_trace": "kaleidoscope\\evidence\\melody_pentas\\it01_flow_trace.png",
+    "out_csv": "kaleidoscope\\evidence\\melody_pentas\\it01_flow.csv"
+   },
+   "program_len": 32,
+   "program_ascii": "\ufffdT3D4N\u0006\u0001.PN&\u0001.PNJ\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PH\u0000",
+   "image": {
+    "image": "kaleidoscope\\evidence\\melody_pentas\\it01_disk.img",
+    "image_bytes": 1474560,
+    "image_sha256": "beceb733e5d389109c53f5e0b59f392f9a6537fde21852c1c6fcae5e8c136d70",
+    "program": "\ufffdT3D4N\u0006\u0001.PN&\u0001.PNJ\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PH\u0000",
+    "program_len": 32,
+    "program_sha256": "3ed5abcd6e62ef5bdd0f3ec9493f0648a8ce8a4afad221d48f20760fa4268960",
+    "boot_sha256": "722485f4592974588189aba580507375f1257d0a922644134f4254a0e25a7d23"
+   },
+   "emulator": {
+    "halted": true,
+    "crash": "",
+    "steps": 3386,
+    "max_addr": 31743,
+    "max_addr_ok": true
+   },
+   "wav": "kaleidoscope\\evidence\\melody_pentas\\it01_note.wav",
+   "played": [
+    [
+     262.0,
+     0.22
+    ],
+    [
+     294.0,
+     0.22
+    ],
+    [
+     330.1,
+     0.22
+    ],
+    [
+     392.1,
+     0.22
+    ],
+    [
+     440.1,
+     0.22
+    ]
+   ],
+   "heard": [
+    [
+     262,
+     0.22
+    ],
+    [
+     294,
+     0.22
+    ],
+    [
+     330,
+     0.22
+    ],
+    [
+     392,
+     0.221
+    ],
+    [
+     440,
+     0.22
+    ]
+   ],
+   "reconcile": {
+    "played": 5,
+    "heard": 5,
+    "matched": 5,
+    "ratio": 1.0,
+    "ok": true
+   },
+   "intencion": {
+    "direction": [
+     0.4964,
+     0.8681
+    ],
+    "angle": 1.0513,
+    "phrase": "avanza hacia el noreste"
+   }
+  },
+  {
+   "iteration": 2,
+   "seed": "kaleidoscope\\evidence\\melody_pentas\\it02_seed.png",
+   "flow": {
+    "stdout": "Cargado kaleidoscope\\evidence\\melody_pentas\\it02_seed.png (64x64)\nPart\u00edculas iniciales: 9\nTicks: 14\nPart\u00edculas spawn: 9\nVivas al final: 0\nSalida: it02_flow_b.png, it02_flow_trace.png, it02_flow.csv",
+    "out_b": "kaleidoscope\\evidence\\melody_pentas\\it02_flow_b.png",
+    "out_trace": "kaleidoscope\\evidence\\melody_pentas\\it02_flow_trace.png",
+    "out_csv": "kaleidoscope\\evidence\\melody_pentas\\it02_flow.csv"
+   },
+   "program_len": 32,
+   "program_ascii": "\ufffdT3D4N\u0006\u0001.PN&\u0001.PNJ\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PH\u0000",
+   "image": {
+    "image": "kaleidoscope\\evidence\\melody_pentas\\it02_disk.img",
+    "image_bytes": 1474560,
+    "image_sha256": "beceb733e5d389109c53f5e0b59f392f9a6537fde21852c1c6fcae5e8c136d70",
+    "program": "\ufffdT3D4N\u0006\u0001.PN&\u0001.PNJ\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PH\u0000",
+    "program_len": 32,
+    "program_sha256": "3ed5abcd6e62ef5bdd0f3ec9493f0648a8ce8a4afad221d48f20760fa4268960",
+    "boot_sha256": "722485f4592974588189aba580507375f1257d0a922644134f4254a0e25a7d23"
+   },
+   "emulator": {
+    "halted": true,
+    "crash": "",
+    "steps": 3977,
+    "max_addr": 31743,
+    "max_addr_ok": true
+   },
+   "wav": "kaleidoscope\\evidence\\melody_pentas\\it02_note.wav",
+   "played": [
+    [
+     262.0,
+     0.275
+    ],
+    [
+     294.0,
+     0.22
+    ],
+    [
+     330.1,
+     0.22
+    ],
+    [
+     392.1,
+     0.22
+    ],
+    [
+     440.1,
+     0.22
+    ]
+   ],
+   "heard": [
+    [
+     262,
+     0.275
+    ],
+    [
+     294,
+     0.221
+    ],
+    [
+     330,
+     0.221
+    ],
+    [
+     392,
+     0.221
+    ],
+    [
+     440,
+     0.22
+    ]
+   ],
+   "reconcile": {
+    "played": 5,
+    "heard": 5,
+    "matched": 5,
+    "ratio": 1.0,
+    "ok": true
+   },
+   "intencion": {
+    "direction": [
+     0.8515,
+     0.5243
+    ],
+    "angle": 0.5519,
+    "phrase": "avanza hacia el noreste"
+   }
+  },
+  {
+   "iteration": 3,
+   "seed": "kaleidoscope\\evidence\\melody_pentas\\it03_seed.png",
+   "flow": {
+    "stdout": "Cargado kaleidoscope\\evidence\\melody_pentas\\it03_seed.png (64x64)\nPart\u00edculas iniciales: 9\nTicks: 15\nPart\u00edculas spawn: 9\nVivas al final: 0\nSalida: it03_flow_b.png, it03_flow_trace.png, it03_flow.csv",
+    "out_b": "kaleidoscope\\evidence\\melody_pentas\\it03_flow_b.png",
+    "out_trace": "kaleidoscope\\evidence\\melody_pentas\\it03_flow_trace.png",
+    "out_csv": "kaleidoscope\\evidence\\melody_pentas\\it03_flow.csv"
+   },
+   "program_len": 32,
+   "program_ascii": "\ufffdT3D4N\u0006\u0001.PN&\u0001.PNJ\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PH\u0000",
+   "image": {
+    "image": "kaleidoscope\\evidence\\melody_pentas\\it03_disk.img",
+    "image_bytes": 1474560,
+    "image_sha256": "beceb733e5d389109c53f5e0b59f392f9a6537fde21852c1c6fcae5e8c136d70",
+    "program": "\ufffdT3D4N\u0006\u0001.PN&\u0001.PNJ\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PH\u0000",
+    "program_len": 32,
+    "program_sha256": "3ed5abcd6e62ef5bdd0f3ec9493f0648a8ce8a4afad221d48f20760fa4268960",
+    "boot_sha256": "722485f4592974588189aba580507375f1257d0a922644134f4254a0e25a7d23"
+   },
+   "emulator": {
+    "halted": true,
+    "crash": "",
+    "steps": 4688,
+    "max_addr": 31743,
+    "max_addr_ok": true
+   },
+   "wav": "kaleidoscope\\evidence\\melody_pentas\\it03_note.wav",
+   "played": [
+    [
+     262.0,
+     0.22
+    ],
+    [
+     294.0,
+     0.22
+    ],
+    [
+     330.1,
+     0.22
+    ],
+    [
+     392.1,
+     0.22
+    ],
+    [
+     440.1,
+     0.22
+    ]
+   ],
+   "heard": [
+    [
+     262,
+     0.22
+    ],
+    [
+     294,
+     0.22
+    ],
+    [
+     330,
+     0.221
+    ],
+    [
+     392,
+     0.22
+    ],
+    [
+     440,
+     0.22
+    ]
+   ],
+   "reconcile": {
+    "played": 5,
+    "heard": 5,
+    "matched": 5,
+    "ratio": 1.0,
+    "ok": true
+   },
+   "intencion": {
+    "direction": [
+     0.4928,
+     0.8702
+    ],
+    "angle": 1.0555,
+    "phrase": "avanza hacia el noreste"
+   }
+  },
+  {
+   "iteration": 4,
+   "seed": "kaleidoscope\\evidence\\melody_pentas\\it04_seed.png",
+   "flow": {
+    "stdout": "Cargado kaleidoscope\\evidence\\melody_pentas\\it04_seed.png (64x64)\nPart\u00edculas iniciales: 9\nTicks: 10\nPart\u00edculas spawn: 9\nVivas al final: 0\nSalida: it04_flow_b.png, it04_flow_trace.png, it04_flow.csv",
+    "out_b": "kaleidoscope\\evidence\\melody_pentas\\it04_flow_b.png",
+    "out_trace": "kaleidoscope\\evidence\\melody_pentas\\it04_flow_trace.png",
+    "out_csv": "kaleidoscope\\evidence\\melody_pentas\\it04_flow.csv"
+   },
+   "program_len": 32,
+   "program_ascii": "\ufffdT3D4N\u0006\u0001.PN&\u0001.PNJ\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PH\u0000",
+   "image": {
+    "image": "kaleidoscope\\evidence\\melody_pentas\\it04_disk.img",
+    "image_bytes": 1474560,
+    "image_sha256": "beceb733e5d389109c53f5e0b59f392f9a6537fde21852c1c6fcae5e8c136d70",
+    "program": "\ufffdT3D4N\u0006\u0001.PN&\u0001.PNJ\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PH\u0000",
+    "program_len": 32,
+    "program_sha256": "3ed5abcd6e62ef5bdd0f3ec9493f0648a8ce8a4afad221d48f20760fa4268960",
+    "boot_sha256": "722485f4592974588189aba580507375f1257d0a922644134f4254a0e25a7d23"
+   },
+   "emulator": {
+    "halted": true,
+    "crash": "",
+    "steps": 3692,
+    "max_addr": 31743,
+    "max_addr_ok": true
+   },
+   "wav": "kaleidoscope\\evidence\\melody_pentas\\it04_note.wav",
+   "played": [
+    [
+     262.0,
+     0.22
+    ],
+    [
+     294.0,
+     0.275
+    ],
+    [
+     330.1,
+     0.22
+    ],
+    [
+     392.1,
+     0.22
+    ],
+    [
+     440.1,
+     0.22
+    ]
+   ],
+   "heard": [
+    [
+     262,
+     0.22
+    ],
+    [
+     294,
+     0.276
+    ],
+    [
+     330,
+     0.221
+    ],
+    [
+     392,
+     0.221
+    ],
+    [
+     440,
+     0.22
+    ]
+   ],
+   "reconcile": {
+    "played": 5,
+    "heard": 5,
+    "matched": 5,
+    "ratio": 1.0,
+    "ok": true
+   },
+   "intencion": {
+    "direction": [
+     0.4941,
+     0.8694
+    ],
+    "angle": 1.054,
+    "phrase": "avanza hacia el noreste"
+   }
+  }
+ ]
+}

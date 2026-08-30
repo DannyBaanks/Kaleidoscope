@@ -1,0 +1,191 @@
+{
+ "nota": "grabacion del motor de audio real de Windows; si la ruta acustica (microfono) esta en silencio en este equipo, se usa la ruta WASAPI loopback del dispositivo de salida",
+ "rounds": [
+  {
+   "round": 0,
+   "transport": "wasapi_loopback",
+   "recording": "<tmp>/phys_r0.wav",
+   "heard": [
+    [
+     262,
+     0.226
+    ],
+    [
+     277,
+     0.227
+    ],
+    [
+     294,
+     0.226
+    ],
+    [
+     311,
+     0.227
+    ],
+    [
+     330,
+     0.226
+    ],
+    [
+     349,
+     0.223
+    ],
+    [
+     370,
+     0.222
+    ],
+    [
+     392,
+     0.221
+    ],
+    [
+     415,
+     0.221
+    ],
+    [
+     440,
+     0.223
+    ],
+    [
+     466,
+     0.224
+    ],
+    [
+     494,
+     0.157
+    ]
+   ],
+   "reconcile": {
+    "played": 12,
+    "heard": 12,
+    "matched": 12,
+    "ratio": 1.0,
+    "ok": true
+   }
+  },
+  {
+   "round": 1,
+   "transport": "wasapi_loopback",
+   "recording": "<tmp>/phys_r1.wav",
+   "heard": [
+    [
+     262,
+     0.226
+    ],
+    [
+     277,
+     0.225
+    ],
+    [
+     294,
+     0.223
+    ],
+    [
+     311,
+     0.224
+    ],
+    [
+     330,
+     0.224
+    ],
+    [
+     349,
+     0.223
+    ],
+    [
+     370,
+     0.224
+    ],
+    [
+     392,
+     0.223
+    ],
+    [
+     415,
+     0.223
+    ],
+    [
+     440,
+     0.223
+    ],
+    [
+     466,
+     0.227
+    ],
+    [
+     494,
+     0.168
+    ]
+   ],
+   "reconcile": {
+    "played": 12,
+    "heard": 12,
+    "matched": 12,
+    "ratio": 1.0,
+    "ok": true
+   }
+  },
+  {
+   "round": 2,
+   "transport": "wasapi_loopback",
+   "recording": "<tmp>/phys_r2.wav",
+   "heard": [
+    [
+     262,
+     0.226
+    ],
+    [
+     277,
+     0.225
+    ],
+    [
+     294,
+     0.223
+    ],
+    [
+     311,
+     0.225
+    ],
+    [
+     330,
+     0.226
+    ],
+    [
+     349,
+     0.223
+    ],
+    [
+     370,
+     0.224
+    ],
+    [
+     392,
+     0.221
+    ],
+    [
+     415,
+     0.223
+    ],
+    [
+     440,
+     0.223
+    ],
+    [
+     466,
+     0.222
+    ],
+    [
+     494,
+     0.163
+    ]
+   ],
+   "reconcile": {
+    "played": 12,
+    "heard": 12,
+    "matched": 12,
+    "ratio": 1.0,
+    "ok": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Temporary output trees created by evidence producers.
+kaleidoscope/stages/evidence/
+**/*_disk_raw/

@@ -1,0 +1,40 @@
+{
+ "nota": "traductor BF->BEAT (celda 8-bit, musica 0..255 Hz); los bucles reusan el scan nativo op_7/op_8 del motor",
+ "bf_source": "++++++++++++[>++++++++++<-]>++++++++>++++++++++++[<.+++++++++++>-]",
+ "bf_len": 66,
+ "translated_len": 188,
+ "expected_notes": [
+  128,
+  139,
+  150,
+  161,
+  172,
+  183,
+  194,
+  205,
+  216,
+  227,
+  238,
+  249
+ ],
+ "played_notes": [
+  128,
+  139,
+  150,
+  161,
+  172,
+  183,
+  194,
+  205,
+  216,
+  227,
+  238,
+  249
+ ],
+ "ok": true,
+ "emulator": {
+  "halted": true,
+  "crash": "",
+  "steps": 37532
+ }
+}

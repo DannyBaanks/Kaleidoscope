@@ -1,0 +1,13 @@
+{
+ "schema": "beat.qemu-smoke.v1",
+ "qemu": "C:\\Users\\progr\\scoop\\apps\\qemu\\current\\qemu-system-i386.exe",
+ "expected_hz": 440.0,
+ "heard": [
+  [
+   440,
+   17.345
+  ]
+ ],
+ "ok": true,
+ "sha256": "50956aa736908dc3b920a71749f891377aa1f3d5cb79e89162785f8c45a80671"
+}

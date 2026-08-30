@@ -1,0 +1,147 @@
+{
+ "ring": "FLOW-B > BEAT > WAV > DETECTOR > INTENCION > FLOW-RG",
+ "iterations": [
+  {
+   "iteration": 0,
+   "seed": "evidence/it00_seed.png",
+   "flow": {
+    "stdout": "Cargado evidence/it00_seed.png (64x64)\nPart\u00edculas iniciales: 9\nTicks: 9\nPart\u00edculas spawn: 9\nVivas al final: 0\nSalida: it00_flow_b.png, it00_flow_trace.png, it00_flow.csv",
+    "out_b": "evidence/it00_flow_b.png",
+    "out_trace": "evidence/it00_flow_trace.png",
+    "out_csv": "evidence/it00_flow.csv"
+   },
+   "program_len": 67,
+   "program_ascii": "\ufffdT3D4N\u0006\u0001.PN\u0015\u0001.PN&\u0001.PN7\u0001.PNJ\u0001.PN]\u0001.PNr\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PH\u0000",
+   "image": {
+    "image": "evidence/it00_disk.img",
+    "image_bytes": 1474560,
+    "image_sha256": "623107e35f56324e91ee5535edfd1cca7b3aaa5fd9a3c5630b8c2ae5d0e35ed2",
+    "program": "\ufffdT3D4N\u0006\u0001.PN\u0015\u0001.PN&\u0001.PN7\u0001.PNJ\u0001.PN]\u0001.PNr\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PN\ufffd\u0001.PH\u0000",
+    "program_len": 67,
+    "program_sha256": "ba013b4e83e70be0635525d93b0ed1613bc7b00b474158ed784419191d7e5995",
+    "boot_sha256": "722485f4592974588189aba580507375f1257d0a922644134f4254a0e25a7d23"
+   },
+   "emulator": {
+    "halted": true,
+    "crash": "",
+    "steps": 14497
+   },
+   "wav": "evidence/it00_note.wav",
+   "played": [
+    [
+     262.0,
+     0.22
+    ],
+    [
+     277.0,
+     0.22
+    ],
+    [
+     294.0,
+     0.22
+    ],
+    [
+     311.1,
+     0.22
+    ],
+    [
+     330.1,
+     0.22
+    ],
+    [
+     349.1,
+     0.22
+    ],
+    [
+     370.1,
+     0.22
+    ],
+    [
+     392.1,
+     0.22
+    ],
+    [
+     415.0,
+     0.22
+    ],
+    [
+     440.1,
+     0.22
+    ],
+    [
+     466.1,
+     0.22
+    ],
+    [
+     494.1,
+     0.22
+    ]
+   ],
+   "heard": [
+    [
+     262,
+     0.22
+    ],
+    [
+     277,
+     0.221
+    ],
+    [
+     294,
+     0.22
+    ],
+    [
+     311,
+     0.221
+    ],
+    [
+     330,
+     0.22
+    ],
+    [
+     349,
+     0.221
+    ],
+    [
+     370,
+     0.22
+    ],
+    [
+     392,
+     0.221
+    ],
+    [
+     415,
+     0.221
+    ],
+    [
+     440,
+     0.221
+    ],
+    [
+     466,
+     0.221
+    ],
+    [
+     494,
+     0.22
+    ]
+   ],
+   "reconcile": {
+    "played": 12,
+    "heard": 12,
+    "matched": 12,
+    "ratio": 1.0,
+    "ok": true
+   },
+   "intencion": {
+    "direction": [
+     -0.2058,
+     -0.9786
+    ],
+    "angle": 4.5051,
+    "phrase": "avanza hacia el sur"
+   }
+  }
+ ]
+}
