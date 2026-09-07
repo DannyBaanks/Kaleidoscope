@@ -1,51 +1,51 @@
 # Kaleidoscope
 
-Kaleidoscope is an experimental closed loop connecting an image-based esolang,
-a real-mode 16-bit music engine, WAV synthesis, note detection, and vector-field
-feedback:
+Kaleidoscope es un bucle cerrado experimental que conecta un esolang basado en imagenes,
+un motor de musica de 16-bit en modo real, sintesis WAV, deteccion de notas y
+retroalimentacion de campo vectorial:
 
 `FLOW-B -> BEAT -> WAV -> detector -> intention -> FLOW-RG`
 
-The public package contains source, deterministic fixtures, generated evidence,
-and the limits observed during reproduction. Start with [GUIA.md](GUIA.md) for
-commands and real output, or read the full
-[Kaleidoscope specification](kaleidoscope/KALEIDOSCOPE_SPEC.md).
+El paquete publico contiene fuente, fixtures deterministas, evidencia generada,
+y los limites observados durante la reproduccion. Empieza con [GUIA.md](GUIA.md) para
+comandos y salidas reales, o lee la
+[especificacion completa de Kaleidoscope](kaleidoscope/KALEIDOSCOPE_SPEC.md).
 
-## Current Evidence
+## Evidencia Actual
 
-Reproduced on 2026-08-29:
+Reproducido el 2026-08-29:
 
-| Probe | Observed result |
+| Sonda | Resultado observado |
 |---|---|
-| FLOW unit tests | 8 passed |
-| Closed ring | 15/15 iterations reconciled (5, 12, or 22 notes) |
-| Brainfuck translation | 12/12 notes matched |
-| FLOW byte sweep | 256/256 consistent |
-| BEAT byte sweep | 255/256 terminate within budget; byte 44 waits for input |
-| Corruption stress | 44/63 exact reconciliations; no round heard more notes than played |
-| Bare-metal QEMU smoke | 440 Hz recovered from the PC speaker under QEMU |
-| Bare-metal QEMU melody | 0 notes heard (12 played) — see below |
+| Pruebas unitarias de FLOW | 8 pasaron |
+| Anillo cerrado | 15/15 iteraciones reconciliadas (5, 12, o 22 notas) |
+| Traduccion a Brainfuck | 12/12 notas coincidieron |
+| Barrido de bytes de FLOW | 256/256 consistentes |
+| Barrido de bytes de BEAT | 255/256 terminan dentro del presupuesto; byte 44 espera input |
+| Stress de corrupcion | 44/63 reconciliaciones exactas; ninguna ronda escucho mas notas de las que toco |
+| Smoke bare-metal QEMU | 440 Hz recuperados del PC speaker bajo QEMU |
+| Melodia bare-metal QEMU | 0 notas escuchadas (12 tocadas) — ver abajo |
 
-Universal BEAT termination is `NOT_DEMONSTRATED`: opcode `,` is an intentional
-keyboard-input boundary and exceeds the 50,000-step test budget without input.
-The acoustic microphone path was not rerun during packaging because it depends
-on local audio hardware.
+La terminacion universal de BEAT es `NOT_DEMONSTRATED`: el opcode `,` es un limite
+intencional de input de teclado y excede el presupuesto de 50,000 pasos sin input.
+La ruta de microfono acustico no se re-ejecuto durante el empaquetado porque depende
+del hardware de audio local.
 
-The canonically-built melody does not sound under QEMU: the engine's `wait_t`
-paces notes with BIOS `int 1Ah`, which does not advance as the Python emulator
-assumes, so note durations collapse to silence there. The emulator's `mini8086.py`
-fakes `int 1Ah` with wall-clock time, masking the bug. A CPU busy-loop delay
-(see `beat/qemu_smoke.asm`) does produce audible notes under QEMU. See
+La melodia construida canonicamente no suena bajo QEMU: el `wait_t` del motor
+sincroniza notas con BIOS `int 1Ah`, que no avanza como el emulador Python
+asume, asi que las duraciones de las notas colapsan a silencio ahi. El emulador
+`mini8086.py` finge `int 1Ah` con tiempo de reloj de pared, enmascarando el bug.
+Un busy-loop de CPU (ver `beat/qemu_smoke.asm`) si produce notas audibles bajo QEMU. Ver
 `kaleidoscope/KALEIDOSCOPE_SPEC.md` (Bare-metal / QEMU).
 
-## Requirements
+## Requisitos
 
-- Python 3.10 or newer
-- NASM on `PATH`
-- `numpy`, `Pillow`, and `pytest`
-- Optional physical-audio probe: `soundcard` and `sounddevice`
+- Python 3.10 o mas reciente
+- NASM en `PATH`
+- `numpy`, `Pillow` y `pytest`
+- Sonda de audio fisico opcional: `soundcard` y `sounddevice`
 
-Install the software dependencies in an isolated environment:
+Instala las dependencias de software en un entorno aislado:
 
 ```powershell
 py -m pip install numpy pillow pytest
@@ -53,15 +53,15 @@ py -m pip install numpy pillow pytest
 
 ## Layout
 
-- `beat/`: BEAT 16-bit assembly source.
-- `flow/`: FLOW interpreter, fixtures, specification, and tests.
-- `kaleidoscope/stages/`: ring stages and evidence producers.
-- `kaleidoscope/evidence/`: reproduced outputs.
-- `methodology/`: claim boundaries and reproduction method.
-- `fixtures/`: fixture inventory.
-- `evidence/SHA256SUMS.txt`: hashes for the evidence package.
+- `beat/`: fuente assembly de BEAT de 16-bit.
+- `flow/`: interprete de FLOW, fixtures, especificacion y pruebas.
+- `kaleidoscope/stages/`: etapas del anillo y productores de evidencia.
+- `kaleidoscope/evidence/`: salidas reproducidas.
+- `methodology/`: limites de claims y metodo de reproduccion.
+- `fixtures/`: inventario de fixtures.
+- `evidence/SHA256SUMS.txt`: hashes del paquete de evidencia.
 
-## License
+## Licencia
 
-FLOW is documented as public domain / CC0 in `flow/README.md`. No broader
-license grant is asserted for files that do not carry one.
+FLOW esta documentado como public domain / CC0 en `flow/README.md`. No se afirma
+una concesion de licencia mas amplia para archivos que no traigan una.
