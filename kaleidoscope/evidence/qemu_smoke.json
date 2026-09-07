@@ -1,6 +1,6 @@
 {
  "schema": "beat.qemu-smoke.v1",
- "qemu": "C:\\Users\\progr\\scoop\\apps\\qemu\\current\\qemu-system-i386.exe",
+ "qemu": "qemu-system-i386.exe",
  "expected_hz": 440.0,
  "heard": [
   [

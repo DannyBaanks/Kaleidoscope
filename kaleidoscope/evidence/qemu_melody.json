@@ -1,6 +1,6 @@
 {
  "schema": "beat.qemu-melody.v1",
- "qemu": "C:\\Users\\progr\\scoop\\apps\\qemu\\current\\qemu-system-i386.exe",
+ "qemu": "qemu-system-i386.exe",
  "image": "it00_disk.img",
  "played": [
   [
