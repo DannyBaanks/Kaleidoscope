@@ -8,3 +8,4 @@ venv/
 # Temporary output trees created by evidence producers.
 kaleidoscope/stages/evidence/
 **/*_disk_raw/
+/.isymcp-duet
